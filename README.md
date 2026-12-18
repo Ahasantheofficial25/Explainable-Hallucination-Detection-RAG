@@ -1,20 +1,20 @@
-\# Explainable Hallucination Detection and Self-Correction in RAG using LLMs
+\# Explainable Hallucination Detection and Self-Correction in RAG
 
 
 
-An explainable Retrieval-Augmented Generation (RAG) framework that detects unsupported or contradictory claims in LLM-generated answers and attempts to correct them using retrieved evidence.
+\*\*An Explainable Retrieval-Augmented Generation Framework using Large Language Models and Natural Language Inference.\*\*
 
 
 
-\## Project Overview
+\## Overview
 
 
 
-Large Language Models can generate hallucinated information even when producing seemingly accurate answers.
+Large Language Models (LLMs) can produce unsupported or factually inconsistent information. This project explores an explainable framework for detecting and reducing such hallucinations in Retrieval-Augmented Generation (RAG) systems.
 
 
 
-This project combines RAG, claim-level verification and Natural Language Inference (NLI) to identify potential hallucinations, explain verification results and support answer self-correction.
+The framework combines document retrieval, claim-level verification, Natural Language Inference (NLI), evidence-based explanations and self-correction to improve the reliability of generated responses.
 
 
 
@@ -22,29 +22,23 @@ This project combines RAG, claim-level verification and Natural Language Inferen
 
 
 
-\- PDF document processing and text extraction.
+\- PDF-based knowledge extraction and processing.
 
-\- Semantic search using FAISS and Sentence Transformers.
+\- Semantic retrieval using Sentence Transformers and FAISS.
 
-\- Answer generation using Qwen through Ollama.
+\- LLM-based answer generation using Qwen through Ollama.
 
-\- Claim extraction and NLI-based verification.
+\- Claim-level hallucination detection.
 
-\- Evidence-based explanations.
+\- NLI-based evidence verification.
 
-\- Self-correction of unsupported answers.
+\- Explainable verification results.
 
-\- Streamlit web interface.
+\- Self-correction of unsupported responses.
 
-\- Evaluation using the RAGTruth dataset.
+\- Interactive Streamlit application.
 
-
-
-\## Technology Stack
-
-
-
-Python | Streamlit | PyTorch | FAISS | Sentence Transformers | Transformers | Ollama | Qwen 2.5 | Scikit-learn
+\- Evaluation using the RAGTruth benchmark.
 
 
 
@@ -52,11 +46,39 @@ Python | Streamlit | PyTorch | FAISS | Sentence Transformers | Transformers | Ol
 
 
 
-PDF Documents → Text Chunking → Embeddings → FAISS Retrieval → LLM Answer Generation → Claim Extraction → NLI Verification → Explanation → Self-Correction
+`PDF Documents → Text Processing → Embeddings → FAISS Retrieval → Answer Generation → Claim Extraction → NLI Verification → Explanation → Self-Correction`
 
 
 
-\## Evaluation Results
+\## Technology Stack
+
+
+
+\*\*Language:\*\* Python
+
+
+
+\*\*LLM:\*\* Qwen 2.5, Ollama
+
+
+
+\*\*NLP \& Deep Learning:\*\* Transformers, Sentence Transformers, PyTorch
+
+
+
+\*\*Retrieval:\*\* FAISS
+
+
+
+\*\*Interface:\*\* Streamlit
+
+
+
+\*\*Evaluation:\*\* RAGTruth, Scikit-learn
+
+
+
+\## Experimental Results
 
 
 
@@ -64,7 +86,7 @@ PDF Documents → Text Chunking → Embeddings → FAISS Retrieval → LLM Answe
 
 
 
-| Metric | Result |
+| Evaluation Metric | Result |
 
 |---|---:|
 
@@ -86,11 +108,15 @@ PDF Documents → Text Chunking → Embeddings → FAISS Retrieval → LLM Answe
 
 
 
-\*Note: Classification metrics are calculated only on the 104 covered responses, not all 1,000 responses.\*
+\*Note: Classification metrics are calculated on the 104 covered responses only. They do not represent overall accuracy across all 1,000 responses.\*
 
 
 
-\## Installation and Execution
+\## Installation \& Usage
+
+
+
+\*\*1. Clone the repository\*\*
 
 
 
@@ -100,17 +126,27 @@ git clone https://github.com/Ahasantheofficial25/Explainable-Hallucination-Detec
 
 cd Explainable-Hallucination-Detection-RAG
 
+```
 
+
+
+\*\*2. Install dependencies\*\*
+
+
+
+```bash
 
 python -m venv venv
 
 venv\\Scripts\\activate
 
-
-
 pip install -r requirements.txt
 
 ```
+
+
+
+\*\*3. Configure Ollama\*\*
 
 
 
@@ -126,7 +162,11 @@ ollama pull qwen2.5-coder:3b
 
 
 
-Configure your `.env` using `.env.example`, then run:
+Configure environment variables using `.env.example`.
+
+
+
+\*\*4. Launch the application\*\*
 
 
 
@@ -138,6 +178,42 @@ streamlit run app.py
 
 
 
+\## Repository Structure
+
+
+
+```text
+
+├── app.py
+
+├── src/
+
+├── evaluation/
+
+├── docs/
+
+├── requirements.txt
+
+├── .env.example
+
+└── README.md
+
+```
+
+
+
+\## Research References
+
+
+
+\- Lewis et al. (2020) — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.
+
+\- Yan et al. (2024) — Corrective Retrieval Augmented Generation.
+
+\- RAGTruth (ACL 2024) — A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models.
+
+
+
 \## Author
 
 
@@ -146,7 +222,7 @@ streamlit run app.py
 
 
 
-GitHub: https://github.com/Ahasantheofficial25
+\[GitHub Profile](https://github.com/Ahasantheofficial25)
 
 
 
