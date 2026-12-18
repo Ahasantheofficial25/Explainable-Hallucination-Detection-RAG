@@ -2,7 +2,7 @@
 
 
 
-\*\*An Explainable Retrieval-Augmented Generation Framework using Large Language Models and Natural Language Inference.\*\*
+\*\*An explainable framework for identifying and reducing hallucinations in Large Language Model (LLM) responses using Retrieval-Augmented Generation (RAG) and Natural Language Inference (NLI).\*\*
 
 
 
@@ -10,11 +10,7 @@
 
 
 
-Large Language Models (LLMs) can produce unsupported or factually inconsistent information. This project explores an explainable framework for detecting and reducing such hallucinations in Retrieval-Augmented Generation (RAG) systems.
-
-
-
-The framework combines document retrieval, claim-level verification, Natural Language Inference (NLI), evidence-based explanations and self-correction to improve the reliability of generated responses.
+This project explores a framework that verifies LLM-generated answers against retrieved document evidence. It performs claim-level hallucination detection, generates explanations for verification results, and attempts to correct unsupported responses.
 
 
 
@@ -22,11 +18,11 @@ The framework combines document retrieval, claim-level verification, Natural Lan
 
 
 
-\- PDF-based knowledge extraction and processing.
+\- PDF document ingestion and processing.
 
-\- Semantic retrieval using Sentence Transformers and FAISS.
+\- Semantic search using Sentence Transformers and FAISS.
 
-\- LLM-based answer generation using Qwen through Ollama.
+\- Answer generation using Qwen 2.5 through Ollama.
 
 \- Claim-level hallucination detection.
 
@@ -36,9 +32,9 @@ The framework combines document retrieval, claim-level verification, Natural Lan
 
 \- Self-correction of unsupported responses.
 
-\- Interactive Streamlit application.
+\- Interactive Streamlit interface.
 
-\- Evaluation using the RAGTruth benchmark.
+\- Evaluation using the RAGTruth dataset.
 
 
 
@@ -54,27 +50,23 @@ The framework combines document retrieval, claim-level verification, Natural Lan
 
 
 
-\*\*Language:\*\* Python
+| Area | Technologies |
 
+|---|---|
 
+| Language | Python |
 
-\*\*LLM:\*\* Qwen 2.5, Ollama
+| LLM | Qwen 2.5, Ollama |
 
+| NLP | Transformers, Sentence Transformers |
 
+| Deep Learning | PyTorch |
 
-\*\*NLP \& Deep Learning:\*\* Transformers, Sentence Transformers, PyTorch
+| Vector Search | FAISS |
 
+| Interface | Streamlit |
 
-
-\*\*Retrieval:\*\* FAISS
-
-
-
-\*\*Interface:\*\* Streamlit
-
-
-
-\*\*Evaluation:\*\* RAGTruth, Scikit-learn
+| Evaluation | RAGTruth, Scikit-learn |
 
 
 
@@ -86,7 +78,7 @@ The framework combines document retrieval, claim-level verification, Natural Lan
 
 
 
-| Evaluation Metric | Result |
+| Metric | Result |
 
 |---|---:|
 
@@ -108,11 +100,11 @@ The framework combines document retrieval, claim-level verification, Natural Lan
 
 
 
-\*Note: Classification metrics are calculated on the 104 covered responses only. They do not represent overall accuracy across all 1,000 responses.\*
+\*Note: Classification metrics are calculated only on the 104 covered responses, not across all 1,000 responses.\*
 
 
 
-\## Installation \& Usage
+\## Installation \& Execution
 
 
 
@@ -166,7 +158,7 @@ Configure environment variables using `.env.example`.
 
 
 
-\*\*4. Launch the application\*\*
+\*\*4. Run the application\*\*
 
 
 
@@ -175,42 +167,6 @@ Configure environment variables using `.env.example`.
 streamlit run app.py
 
 ```
-
-
-
-\## Repository Structure
-
-
-
-```text
-
-├── app.py
-
-├── src/
-
-├── evaluation/
-
-├── docs/
-
-├── requirements.txt
-
-├── .env.example
-
-└── README.md
-
-```
-
-
-
-\## Research References
-
-
-
-\- Lewis et al. (2020) — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.
-
-\- Yan et al. (2024) — Corrective Retrieval Augmented Generation.
-
-\- RAGTruth (ACL 2024) — A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models.
 
 
 
@@ -227,4 +183,8 @@ streamlit run app.py
 
 
 \---
+
+
+
+
 
