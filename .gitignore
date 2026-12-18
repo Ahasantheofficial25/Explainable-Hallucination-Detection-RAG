@@ -1,0 +1,33 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Datasets and generated files
+data/
+outputs/
+
+# Model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pkl
+*.faiss
+
+# Temporary files
+*.log
+*.tmp
+*.progress.jsonl
+
+# IDE settings
+.vscode/
+.idea/

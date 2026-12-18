@@ -1,0 +1,13 @@
+streamlit==1.42.2
+sentence-transformers==3.4.1
+transformers==4.48.3
+tokenizers==0.21.0
+faiss-cpu==1.10.0
+PyMuPDF==1.25.3
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
+requests==2.32.3
+python-dotenv==1.0.1
+tqdm==4.67.1
+pytest==8.3.4
